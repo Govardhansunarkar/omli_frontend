@@ -25,7 +25,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [token, setToken] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(true);
   const router = useRouter();
-  const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://omli-backend.onrender.com";
+  const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://omli-backend-1.onrender.com";
 
   useEffect(() => {
     const storedToken = localStorage.getItem("token");
